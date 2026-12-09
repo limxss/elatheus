@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255, 246, 229);
+}
+header{
+    background-color: #ffe8cb;;
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    align-items: center;
+}
+.redes{
+    display: flex;
+    gap: 20px
+}
+.logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    transform: scale(1.12);
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+}
+header img{
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+}
+header img:hover{
+    transform: scale(1.15);
+    transition: 0.3s;
+}
+.bag:hover{
+    cursor: pointer;
+}
+.banner{
+    background-image: url(img/anelescurocetim.png);
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+    h1{
+        font-size: 40px;
+    }
+}
+.loja{
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    padding: 10px;
+    padding-top: 42px;
+    align-items: start;
+}
+
+.categorialat {
+    background-color: #ffe8cb;
+    padding: 20px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    text-align: center;
+}
+
+.categorialat a {
+    display: block;
+    width: 100%;
+    padding: 18px 10px;
+
+    border: 1px solid #e3d0b8;
+    border-radius: 12px;
+
+    text-decoration: none;
+    color: #171311;
+    font-size: 17px;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.categorialat a:hover {
+    background-color: #c99b61;
+    color: white;
+}
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);   
+    gap: 20px;
+    text-align: center;
+
+    p{
+        padding-bottom: 8px;
+    }
+}
+.produtos img {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.produtos img:hover{
+    transform: scale(1.14);
+    transition: 0.3s;
+}
+
+button{
+    padding: 5px;
+    background-color: rgb(255, 246, 229);
+    width: 70px;
+    border-radius: 8px;
+    border: 1px solid, #171311;
+    cursor: pointer;
+
+}
+button:hover{
+    transform: scale(1.08);
+    transition: 0.3s;
+    background-color: #171311;
+    color: white;
+}
+footer{
+    width: 100%;
+    height: 50px;
+
+    background-color: #171311;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+header{
+    background-color: #ffe8cb;;
+    width: 100%;
+    height: 6px;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    align-items: center;
+}
+.loja{
+    display: block;
+    gap: 20px;
+    padding: 10px;
+}
+.produto{
+    padding-top: 20px;
+}
+.redes{
+    display: flex;
+    gap: 20px
+}
+.logo{
+    width: 30px;
+    height: 30px;
+    border-radius: 100px;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    transform: scale(0.8);
+    border-radius: 100px;
+}
+header img{
+    width:25px;
+    height:25px;
+    border-radius: 10px;
+}
+header img:hover{
+    transform: scale(1.15);
+    transition: 0.3s;
+}
+.bag:hover{
+    cursor: pointer;
+}
+.categorialat {
+    background-color: #ffe8cb;
+    padding: 10px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.categorialat a {
+    display: block;
+    width: 100%;
+    padding: 10px 10px;
+
+    border: 1px solid #e3d0b8;
+    border-radius: 12px;
+
+    text-decoration: none;
+    color: #171311;
+    font-size: 17px;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.categorialat a:hover {
+    background-color: #c99b61;
+    color: white;
+}
+.toponav {
+    position: fixed;
+    bottom: 75px;
+    right: 20px;
+    z-index: 10;
+}
+
+.toponav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.toponav img {
+    width: 40px;
+    height: 40px;
+}

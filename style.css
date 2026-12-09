@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255, 246, 229);
+}
+header{
+    background-image: url(img/Joias\ Douradas\ em\ Elegante\ Composição.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 500px;
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+}   
+.logo{
+    border-radius: 100px;
+    width: 40px;
+    height: 40px;
+}
+header .logo:hover{
+    border-radius: 100px;
+    width: 50px;
+    height: 50px;
+    transition: 0.3s ease; 
+}
+nav{
+    display: flex;
+    gap: 25px;
+}
+header a{
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+header a:hover{
+    color: rgb(40, 32, 32);
+    font-size: 18px;
+    transition: 0.3s;
+}
+.es {
+    padding-top: 15px;
+    font-size: 18px;
+    font-style:oblique;
+    font-weight: bold;
+}
+.sobre {
+    padding-top: 25px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    padding-bottom: 10px;
+}
+.categorias{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.categoriasImg{
+    display: grid;
+    grid-template-columns: repeat(2, 300px);
+    gap: 30px;
+    justify-content: center;
+}
+.categoriasImg img{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+.categoriasImg a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    text-decoration: none;
+    color: black;
+}
+.categoriasImg img:hover{
+    width: 340px;
+    height: 340px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+footer {
+    background-color: #171311;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    gap: 5px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+footer img {
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+footer p {
+    color: white;
+    text-align: center;
+    white-space: nowrap;
+    margin: 0;
+}
+@media screen and (max-width: 768px) {
+    header{
+        background-image: url(img/anelescurocetim.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        width: 100%;
+        height: 300px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        nav{
+         display: flex;
+         gap: 10px;
+        }       
+
+        a {
+            font-size: 15px;
+        }
+        .logo{
+            width: 30px;
+            height: 30px;
+        }
+    }
+    h1{
+        font-size: 35px;
+    }
+    p{
+        font-size: 15px;
+        text-align: center;
+    }
+    
+    
+.categorias{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.categoriasImg{
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    gap: 20px;
+    justify-content: center;
+}
+.categoriasImg img{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.categoriasImg a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    text-decoration: none;
+    color: black;
+}
+.categoriasImg img:hover{
+transform: scale(0.5);
+    border-radius: 20px;
+    transition: 0.3s;
+}
+}
